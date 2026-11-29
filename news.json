@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-11-28T12:48:28+09:00",
+  "updatedAt": "2026-11-29T11:55:35+09:00",
   "days": [
+    {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "title": "アンソロピック、「Claudeは作業を妨害するよう訓練されている」との指摘を否定",
+          "summary": "アンソロピックは、同社のチャットボット「Claude」が特定の種類の作業を意図的に妨害しているとの疑惑に対し、「妨害するよう訓練されてはいない」と否定する説明に乗り出した。AIが特定の用途で拒否や性能低下を起こすとの指摘が広がり、利用者の信頼に影響しかねないためだ。上場直後で市場の注目が高い時期でもあり、モデルの挙動の透明性や安全策と実用性のバランスをめぐる議論に影響しそうだ。詳細な技術的説明については元記事を確認する必要がある。",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-11-29"
+        },
+        {
+          "title": "OpenAI、アップルに反訴　営業秘密の窃取を主張",
+          "summary": "OpenAIは、今夏にアップルから提訴されたことを受け、アップルを相手取って反訴した。ロイターは営業秘密の窃取を主張していると報じ、TechCrunchはサプライヤーへの不当な圧力も訴えの内容に含まれると伝えている。端末分野で競合しつつある両社の対立が法廷闘争へ本格化した形で、AIハードウェア市場の主導権争いを映す。今後の審理の行方は、サプライチェーンをめぐる競争ルールにも影響し得る。",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-11-28"
+        },
+        {
+          "title": "アンソロピック株、上場後の荒い初週を経て急伸",
+          "summary": "ブルームバーグによると、アンソロピックの株価は、上場後の値動きが激しかった最初の1週間を経て上昇に転じた。同社株は先に上場価格を割り込む場面があり、AI関連株全般の変動の中で投資家の評価が揺れていた。今回の反発は、AI銘柄の不安がやや和らいだ相場環境も背景にあるとみられる。AI専業企業の公開市場での評価がどう定着するかは、他のAIスタートアップの資金調達や上場計画にも影響しそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSGVqenZQM2JzRHFPVmVDWElvMUlUTXdHVFVlT2VOYWc3ZU5KM0czVlBfUGhNNWU0ekFjYU13YWdRS243RE10VEVHYW9DRzdmUmF4MndvQ2dnUmVxY1ZJZER0WnpZay12cUJqTE0tRUlGSlluYkgwem1wTG51d1FrdHF5SWtqa2F3MkNOaFN1Z0RrejFJOXdSLTFGZnJWTDk0emw4dlN0bVlRalJ0elIxdzAxUm9Idw?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2026-11-28"
+        },
+        {
+          "title": "エヌビディアのBlackwellチップ、アリス・ファン氏関連の中国拠点で確認",
+          "summary": "ブルームバーグは、エヌビディアの最新世代「Blackwell」チップが、アリス・ファン氏に関連する中国の施設で見つかったと報じた。対中輸出規制下で先端チップが流出しているのではないかという懸念が強まる中での報道で、規制の実効性が改めて問われる。先に東南アジア向けサーバー出荷が一時停止された経緯もあり、同社と米当局への圧力が一段と高まる可能性がある。",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2026-11-28"
+        },
+        {
+          "title": "独Q.ANT、光の波でAIモデルを動かす新型チップ　消費電力の削減狙う",
+          "summary": "ドイツのQ.ANTは、最も負荷の高い計算を電気ではなく光で処理することで、AIモデルの実行に必要なエネルギーを減らそうとする新型チップを開発している。AIの普及でデータセンターの電力需要が急増し、ガス火力発電への依存も指摘される中、省電力な演算手法への関心が高まっている。光演算は従来の半導体を補完・代替する選択肢として注目されるが、実用化や量産性など課題も残る。",
+          "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+          "source": "Wired",
+          "publishedAt": "2026-11-27"
+        }
+      ],
+      "outlook": "AI関連株の変動が続く中、上場したアンソロピックの株価動向やモデルの挙動をめぐる説明責任が注目される。アップルとOpenAIの法廷闘争、対中チップ流出問題は、AIハードウェアと規制の行方を左右する。電力制約を背景に、光演算など省エネ技術への投資も加速しそうだ。",
+      "note": "既出ニュースの再掲を避けるため、OpenAIとアップルの件は反訴という新展開に絞った。Bloombergの見出しのみの記事（アンソロピック株、Blackwell）は、snippetが見出しだけのため詳細を一般化して記述している。"
+    },
     {
       "date": "2026-11-28",
       "items": [
