@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-11-30T12:16:00+09:00",
+  "updatedAt": "2026-12-01T19:34:00+09:00",
   "days": [
+    {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "title": "アンソロピック、次期モデルの事前学習を6週間延期　アモデイ氏は最先端AIを減速させる法整備を要求",
+          "summary": "アンソロピックは安全性と「自己改善」への懸念から、次期モデルの事前学習開始を6週間延期した。AIの自己改善に対する「速度制限」として、14日間の待機期間も設けるとしている。ダリオ・アモデイCEOはフロンティアAIのペースを抑える法律の必要性も訴えた。一方で、同社のロビー活動や流出した法案草案は別の姿を示しているとの批判もある。数時間後にはOpenAIのアルトマン氏らも超知能への制限を求めたが、政府の役割や執行の仕組みには触れておらず、業界の自主規制の実効性が問われている。",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "source": "Ars Technica",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "アンソロピックの暗号研究、「暗号解読」の憶測は否定　ポスト量子標準への新たな攻撃手法が焦点",
+          "summary": "フロンティアラボが大数の素因数分解を飛躍的に高速化する数学的ブレークスルーを得たとの噂が広がり、暗号が破られるとの懸念が出ていた。アンソロピックは暗号の欠陥を見つけたものの、差し迫った脅威ではないと説明した。報道によると、今回の研究が影響するのは現在広く使われる暗号ではなく、ポスト量子暗号を支える格子系の仕組みだという。NISTの標準に対する攻撃は従来より遅くコストも高い手法とされる。それでもAIが暗号分析の新たな武器になり得ることは示されており、移行計画への影響が注目される。",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+          "source": "Wired",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "カナダ、AIを使ったサイバー侵入を検知　政府系ウェブサービスを一時オフラインに",
+          "summary": "カナダ政府はAIを利用したとみられるサイバー侵入を検知し、被害拡大を防ぐため政府系のウェブサービスをオフラインにした。公共ウェブサイトの停止の可能性にも言及している。AIを使った攻撃が実際に政府機関のサービス停止という具体的な影響を招いた事例として注目される。直近ではAI攻撃ツールの悪用や0-dayの自律的な発見・悪用も報告されており、各国政府にとって防御体制の見直しが急務となる。詳細な攻撃手法や被害範囲は今後の発表を待つ必要がある。",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWG1WQTNUWVNFajFtRVV4XzY5R05IeDh3STJHSzVUV2ZDUWN1VUQyeC1xV0k3S0Y1MThsN2wxNVp4Y1JWa0xoa1l6dTJ2U2xidUpVV2RYS1ZYUHQweHNjQU9FU2tTTGZabDBtQUdFc1B1MnZBZUx2OW9YUmpCUUxHbUZ2dWQtcWE3R1MyWGNSNE1GSFRMU0dvMVJoR3lGVk5XVk80M2JpYkhmSlh4cTJqZg?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "AWS、AIが一緒に文書を編集する「AWS Quick」を発表　Office勢に挑む",
+          "summary": "アマゾンはAIエージェントが文書・スプレッドシート・プレゼンの編集やコメント付けを行う生産性ソフト「AWS Quick」を打ち出した。人間と並んで独自のカーソルで編集に加わる設計で、マイクロソフトのOfficeに対抗する狙いがある。アマゾンが生産性ソフトに再挑戦する形で、今回はエージェント機能を前面に出す。企業向けAIエージェントの主戦場が、コーディングから日常業務の文書作成へ広がっていることを示す動きだ。AWSは同日、Amplifyのデプロイ支援にもエージェントを追加している。",
+          "url": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/",
+          "source": "ZDNET",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "title": "グーグルとMolecule.one、AIで商業的に有用な化学反応を発見　自動化ラボが拓く「エイリアン科学」",
+          "summary": "グーグルとMolecule.oneは、AIを使って商業的に意味のある新しい化学反応を発見した。人間の発想にとらわれない探索を自動化された実験室で回す手法で、記事は「エイリアン科学」への道筋と位置づけている。創薬や材料科学など幅広い分野の研究開発のあり方を変える可能性がある。AIが仮説生成から検証まで担う科学の自動化が、実用段階に近づいていることを示す事例だ。再現性や発見の検証、人間の研究者の役割をどう設計するかが今後の課題になる。",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "outlook": "フロンティアAIの減速や規制をめぐり、アンソロピックとOpenAIが同時に声を上げたことで、実効性のある法制度の議論が加速しそうです。一方でAIの能力は暗号分析、サイバー攻撃、科学発見へと急速に広がっています。攻撃・防御双方の備えと、AIを使った研究や業務の自動化の成果が、今後数週間の焦点になるでしょう。",
+      "note": "AWS Quickの記事は詳細が限られるため、要約はsnippetの範囲と一般的な背景に留めています。カナダの侵入事案もsnippetが短く、詳細は今後の続報を要します。"
+    },
     {
       "date": "2026-11-30",
       "items": [
