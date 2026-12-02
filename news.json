@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-01T19:34:00+09:00",
+  "updatedAt": "2026-12-03T02:20:28+09:00",
   "days": [
+    {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "title": "OpenAI、常時稼働エージェント「Dots」をChatGPT Plusに拡大　月額20ドルで利用可能に",
+          "summary": "OpenAIは9月に発表した常時稼働型のAIエージェント「Dots」を、月額20ドルのChatGPT Plusにも開放した。これまではPro（月額100ドル〜）やBusiness Premium、Enterprise向けに限られていた。あわせてモバイルアプリのデザインを刷新し、Dots用のタブも追加する。エージェント機能が高価格帯から一般ユーザー層へ広がることで、競合他社の価格・提供戦略にも影響しそうだ。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "source": "The Verge",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "アマゾン、オープンウェイトの新モデル「Ergo」を公開　米国発の対中国・対プロプライエタリ勢の選択肢に",
+          "summary": "アマゾンは年次カンファレンスで、オープンウェイトの大規模言語モデル「Ergo」と、より高速なAIチップを発表した。同社はErgoを「これまでで最も高性能」と位置づけ、米国発のオープンウェイトモデルとして中国勢やプロプライエタリ勢に対抗する存在になると見られている。LLM競争で存在感が薄れていたアマゾンの再参入を示す動きだ。自社チップとの組み合わせで、モデルからインフラまで垂直統合する戦略が一段と鮮明になった。",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+          "source": "Wired",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "AWS、AnthropicのClaudeを初めてオンプレミスで提供　顧客データセンターに展開",
+          "summary": "AWSは、フルマネージドのAIインフラ「AI Factories」の選択肢としてAnthropicのClaudeを提供し、同モデルが初めて顧客のデータセンター内で稼働する形になる。データ主権や規制、機密性の理由でクラウドにデータを出せない企業・官公庁にとって、最先端モデルを自社環境で使える道が開ける。AnthropicにとってもエンタープライズでのAWS経由の展開が広がる意味を持つ。",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "メタ、Instagramで未表示のリアルなAI生成コンテンツをおすすめから除外　ラベル義務を写真風画像に拡大",
+          "summary": "メタはInstagramとFacebookでAIラベルの要件を拡大し、本物の写真と見間違えかねないフォトリアルなAI生成画像にも開示を求める。ラベルのない「リアルなAIコンテンツ」はレコメンドの対象から外される。生成AIによる偽画像がフィードに溢れる中、プラットフォーム側が表示面での抑制に踏み込む形だ。クリエイターには開示の徹底が求められ、他のSNSの対応にも波及しそうだ。",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "source": "The Verge",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "title": "ジオ、アクセンチュアと4.8億ドルの企業向けAI合弁　米国市場を狙う",
+          "summary": "インドのアンバニ氏率いるジオ（リライアンス）は、アクセンチュアと約4億8000万ドル規模の企業向けAI合弁事業を設立する。リライアンスの各事業をAI製品の開発・検証の場とし、アクセンチュアのグローバルな顧客基盤を通じて販売する構想だ。インド発の大手が米国の企業向けAI市場に本格参入する動きで、コンサル大手との組み合わせにより販路の強さを狙う。",
+          "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-02"
+        }
+      ],
+      "outlook": "エージェントの低価格化・一般化とオンプレミス提供、米国発オープンウェイトモデルの登場により、AI競争はモデル性能だけでなく提供形態や価格、インフラの垂直統合へ軸足を移しつつある。一方で偽コンテンツ対策などプラットフォーム側の規制色も強まり、企業向けAI市場では提携による販路争いが続きそうだ。",
+      "note": "既出リストにあるエヌビディアのフアン氏関連（議会証言）は、新たな進展（チップ流出の認定など）がありましたが、ここでは見送り、別テーマでカバーしました。"
+    },
     {
       "date": "2026-12-01",
       "items": [
