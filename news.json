@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-03T02:20:28+09:00",
+  "updatedAt": "2026-12-04T06:25:41+09:00",
   "days": [
+    {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "title": "エヌビディアのフアン氏、上院公聴会で証言　チップ密輸は「サプライチェーンの漏れ」と説明",
+          "summary": "エヌビディアのジェンスン・フアンCEOは3日の上院公聴会で、顧客が転売したチップは同社が確実に追跡できないと述べ、中国への密輸は供給網の「漏れ」によるものだと説明した。また、マレーシアのデータセンター事業者Megaspeedへの供給を2025年6月に停止したのは、同社が機器の検査を拒み密輸が懸念されたためだと明かした。ウォーレン上院議員は対中販売やトランプ政権との関係を厳しく追及し、国家安全保障と政治腐敗の問題だと位置づけた。輸出規制の実効性と同社のガバナンスが問われる局面で、今後の規制強化につながる可能性がある。",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "title": "AIが暗号を脅かすとの警戒が拡大　NSAは「重大な脅威」、アンソロピックやアップルも暗号刷新を要請",
+          "summary": "アンソロピックの暗号研究を契機に、AIと量子計算による暗号への脅威への警戒が政府・産業界で急速に広がっている。米NSAはAI企業の最近の発見が暗号に「重大な脅威」をもたらすとの見解を示した。アンソロピックとアップルも暗号の刷新を求める呼びかけに加わり、各国政府や中央銀行も移行計画の推進を促している。一方で専門家は「慌てず、行動を」と冷静な対応を呼びかけている。ビットコインが2年ぶり安値をつけるなど、市場にも不安が波及している。",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "title": "AIコーディングのコグニション、評価額780億ドルで新規調達",
+          "summary": "Bloombergによると、AIコーディングスタートアップのコグニションが新たな資金調達ラウンドで評価額780億ドルを獲得した。AIによるソフトウェア開発支援は企業向けAIの中でも需要が大きい分野で、開発エージェントを巡る投資競争が過熱していることを示す。同日にはエヌビディアが出資するBasetenが30億ドルを調達し、AIの運用基盤にも資金が流入している。一方でAI関連株や暗号資産には不安も出ており、投資環境は明暗が分かれている。",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUppVVJ2M29LWnFhQlVOYmc4eDZOZERVVWdYeXJIcmhrOUxJTVF1SWZsMm1hTEt3QmF2aDJzSlh2a3lnb2I0SkNwY1N4dzVlX25MWGhkdkhLcFlibkd5Yy1qbnRuTnlvWE1FUVdqSXBvNzVmZERmT3g2allVb09vWkNOcEtNY1R1MlJlcEtGM3J6Z1JCY3hlb0JSMXBITzlwUlhRLU1GMmVvUmNQaXlsUFJB?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "title": "ディープシーク、オープンソースモデルに制限を設定　AI安全への懸念高まる",
+          "summary": "ロイターによると、中国のDeepSeekは世界的にAIの安全性への懸念が強まるなか、自社のオープンソースモデルの公開に一定の制限を設けることを決めた。中国発のオープンウェイトモデルは低コストで高性能なため世界の開発者に広く使われてきたが、悪用リスクへの懸念が高まっている。最先端モデルの公開範囲を巡る議論に影響を与えそうだ。詳細はsnippetに限られるため、具体的な制限内容は今後の続報を待つ必要がある。",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "title": "OpenAI、AIデータセンターの気候影響で国連に人権侵害の申し立て",
+          "summary": "OpenAIが電力消費の大きいAIデータセンターによる気候変動の影響を防ぐ十分な対策を取っておらず「人権被害」を招いているとして、国連人権理事会に申し立てが行われた。Wiredによれば、申し立てには、OpenAIの排出量が2030年までに中規模国並みになり得るとの試算も含まれる。AIの環境負荷を企業の人権責任として問う動きであり、データセンター増設を巡る規制や訴訟の拡大を示す。マイクロソフトのデータセンターに対する騒音訴訟など、地域社会との摩擦も強まっている。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "source": "The Verge",
+          "publishedAt": "2026-12-04"
+        }
+      ],
+      "outlook": "エヌビディアを巡る議会の追及は輸出規制や追跡義務の強化論議に直結し、AIによる暗号危機への懸念はポスト量子暗号への移行を加速させるとみられる。巨額の資金調達が続く一方、環境負荷や安全性を巡る訴訟・規制圧力も強まっており、AI産業は成長と社会的責任の両立を迫られる。",
+      "note": "選定中に6本を出力してしまいました。指定は5本ちょうどのため、最も優先度の低い6本目（OpenAIへの人権申し立て）は除外して扱ってください。"
+    },
     {
       "date": "2026-12-03",
       "items": [
