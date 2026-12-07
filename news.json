@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-06T12:07:16+09:00",
+  "updatedAt": "2026-12-07T12:13:26+09:00",
   "days": [
+    {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "title": "米NSA、AIを使った暗号研究への制限を検討　ロイター独自報道",
+          "summary": "ロイターは、米国家安全保障局（NSA）がAIを活用した暗号関連の研究・作業に制限を課すことを検討していると独自に報じた。OpenAIとアンソロピックが発見した暗号の数学的弱点が連邦の安全保障機関に警戒を呼んだ流れを受けた動きとみられる。AIが暗号解析を加速させる可能性への懸念が、政府による研究規制という新たな段階に入ったことを示す。実際に制限が導入されれば、学術界や民間のセキュリティ研究、ポスト量子移行の作業にも影響しかねない。詳細な内容は今後の続報を待つ必要がある。",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "title": "ビットコインが約3年ぶり安値圏に、AIによる暗号破りへの不安が重荷",
+          "summary": "ロイターによると、ビットコインは約3年ぶりの安値圏で推移しており、AIが暗号を脅かすとの懸念が売り材料になっている。OpenAIとアンソロピックが「差し迫った脅威ではない」と説明したことで、ブルームバーグは相場が落ち着きを取り戻しつつあると伝えた。ただ、ネット暗号の弱点発見をきっかけにした不安は、暗号資産市場にも波及した形だ。AIの研究成果が金融市場の価格を直接動かす事例であり、ポスト量子移行の進捗や当局の対応が今後も相場の材料になりうる。",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "title": "ブランチ司法長官、エヌビディアに「犯罪はない」との見解　日曜の報道番組で擁護",
+          "summary": "トッド・ブランチ米司法長官が日曜の複数のニュース番組に出演し、エヌビディアは犯罪を犯していないとの認識を示して同社を擁護した。同社を巡っては、フアン氏の議会証言や決算報告の遅れなどを巡る疑惑が広がっており、司法のトップが公に見解を示すのは異例だ。TechCrunchは、フアン氏が非公開の議会証言で「覚えていない」を138回、「わからない」を122回繰り返したとも伝えている。政権と大手AI半導体企業の距離感や、議会による追及の行方が今後の焦点となる。",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "title": "アップル、AIエージェント向けの「App Store」を構築か　ブルームバーグ報道",
+          "summary": "The Vergeは、ブルームバーグのマーク・ガーマン氏の報道として、アップルがAIエージェント向けのApp Storeを構築する可能性があると伝えた。アップルはSiriを完全にエージェント型のAIチャットボットへ作り替えようと急いでおり、サードパーティのサービスとの連携も進めている。これまでは連携用の拡張機能がApp Store内の専用セクションに並ぶとの観測があったが、新たな報道はそれとは異なる構想を示唆する。実現すれば、エージェント時代のアプリ流通と収益化の主導権を握る動きになり、開発者やAI各社にも影響が及ぶ。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "source": "The Verge",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "title": "バイブコーディングのAnything、AIアプリビルダーを終了　評価額1億ドルから1年",
+          "summary": "AIで自然言語からアプリを作る「バイブコーディング」のスタートアップAnythingが、評価額1億ドルに到達してから1年でAIアプリビルダーの提供を終了する。同社は顧客に対し、競合のReplitへ移行するよう勧めている。この分野は参入が相次ぎ、大手のコーディングツールとの競争も激しいため、資金調達で高い評価を得ても事業を継続するのは難しいことを示す事例だ。AIアプリ開発ツール市場の淘汰が進み、勝ち組への集約が加速する可能性がある。",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-07"
+        }
+      ],
+      "outlook": "AIと暗号をめぐる不安は、市場の動揺とNSAによる研究規制の検討という形で政策面に広がっており、ポスト量子移行を急ぐ動きが続きそうだ。エヌビディアを巡る政治的な攻防や、アップルのエージェント戦略、AIスタートアップの淘汰も、今後数週間の焦点となる。",
+      "note": "既出リストとの重複を避けるため、暗号関連は新展開（NSAの規制検討、ビットコイン安）に絞った。ビットコイン記事のURLはGoogleニュース経由のRSSリンク。"
+    },
     {
       "date": "2026-12-06",
       "items": [
