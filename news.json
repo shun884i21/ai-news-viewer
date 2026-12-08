@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-07T12:13:26+09:00",
+  "updatedAt": "2026-12-08T16:30:49+09:00",
   "days": [
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "title": "エヌビディア・OpenAI・マイクロソフト、AIエージェントの相互運用コンソーシアムを結成",
+          "summary": "エヌビディア、OpenAI、マイクロソフトがAIエージェントの相互運用性を高めるためのコンソーシアムを設立すると、ロイターとブルームバーグが報じた。エージェント向け規格が乱立する中、共通の土台づくりを狙う動きとみられる。ただしThe Registerは、新たな標準化団体がさらに競合規格を増やす可能性を皮肉っている。企業がエージェントを実運用するうえで、ベンダー間の連携がしやすくなるかが焦点となる。主導権争いの行方は今後の採用状況次第だ。",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "title": "ニューヨーク・タイムズ、マスク氏のSpaceXSIをAI学習めぐり著作権侵害で提訴",
+          "summary": "ニューヨーク・タイムズが、イーロン・マスク氏のSpaceXSIをAIの学習における著作権侵害で提訴したとロイターが報じた。報道機関によるAI企業への訴訟はこれまでOpenAIなどが中心で、マスク氏側の企業が対象となる点が目を引く。学習データの無断利用の是非は、AI業界全体の法的リスクとして残り続けている。判決や和解の行方は、今後のデータ調達やライセンス契約のあり方に影響を与えそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "title": "エヌビディアと北京当局の秘密合意が中国AI勢の追い上げを後押し　DeepSeekが言及",
+          "summary": "TechCrunchによると、DeepSeekは2024年に最先端級の大規模言語モデルを学習する際、エヌビディアと中国政府の間の秘密合意の対象となった技術を使ったと明らかにした。中国のAI研究所が米国勢に急速に追いついた背景に、輸出規制をめぐる複雑な取り決めがあった可能性を示す。米議会で対中チップ規制強化が議論され、エヌビディアへの追及も続く中、新たな火種となりうる。規制の実効性や同社の対応が改めて問われそうだ。",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "title": "OpenAI首席科学者「停止点を定めるべき」　アンソロピックCEOは中国が応じなければ停止すべきでないと主張",
+          "summary": "OpenAIのヤクブ・パチョツキ首席科学者はMIT Technology Reviewに対し、AI開発の軍拡競争が最大の懸念だとし、無制限な開発は制御不能なシステムを招きかねないため「停止点を設けるべきだ」と語った。一方、アンソロピックのアモデイCEOはロイターなどの報道で、米国がAI開発を一時停止するのは中国も同調する場合に限るべきだと述べた。最先端AI各社のトップが減速論に言及するのは異例で、規制や国際協調をめぐる議論が一段と本格化しそうだ。",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "source": "MIT Technology Review",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "title": "OpenAI、銃乱射事件の訴訟で棄却を申し立て　ChatGPT会話の非公開要求は裁判所が却下",
+          "summary": "OpenAIは、タンブラーリッジの学校銃乱射事件をめぐる訴訟について、法的責任を否定して棄却を求めた。連邦判事は数日前、ChatGPTの会話の抜粋を非公開にしたいとの同社の申し立てを退けている。生成AIとの対話が重大事件に関与したとされる訴訟として注目され、AI企業の責任範囲や利用者データの扱いに関する先例となる可能性がある。裁判の進展次第では、安全対策や情報開示の義務づけにも影響が及びそうだ。",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-08"
+        }
+      ],
+      "outlook": "AIエージェントの標準化をめぐる業界連合の動きや、著作権・安全性をめぐる訴訟が同時に進み、AIの実用化と責任の線引きが並行して問われる局面にある。さらに、トップ自らが開発の減速に言及し、対中チップ規制やエヌビディア問題も絡むことで、規制・地政学の議論は今後さらに熱を帯びそうだ。",
+      "note": "一部の記事はsnippetが見出しのみのため、詳細は一般化した表現に留めています。"
+    },
     {
       "date": "2026-12-07",
       "items": [
