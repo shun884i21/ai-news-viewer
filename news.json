@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-10T19:16:03+09:00",
+  "updatedAt": "2026-12-11T20:28:58+09:00",
   "days": [
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "title": "エヌビディア、地域クラウド向けにGPU単体販売を停止　自社保有のシステムを提供へ　チップ密輸対策",
+          "summary": "ジェンセン・フアンCEOは米下院情報委員会の非公開公聴会に向けた発言で、チップ密輸対策として新たなコンプライアンス方針を採ると表明した。地域クラウド事業者にはGPUを売り切らず、エヌビディアが所有権を保持したままシステム一式を提供する方式に改める。これにより同社は顧客の運用への前例のない監督権を持つことになり、ビジネスモデルの大きな転換となる。一方、非公開証言の内容に一部議員は強い不満を示しており、規制当局や議会との緊張は続く見通しだ。",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "source": "The Verge",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "グーグルのエンジニアが「AI開発の無謀なペース」を理由に退職　AI兵器への姿勢転換にも反発",
+          "summary": "グーグルに14年間勤めたエンジニアのジェフ・クリングナー氏が、AIの開発ペースが無謀だとして公に退職を表明した。同氏はAI兵器を作らないとしてきた同社の従来の立場から転換したことにも反発している。大手テック企業内部から、安全性や軍事利用をめぐる懸念が顕在化した事例といえる。AI競争の加速に対する現場の不信感を示す動きとして、他社の従業員や政策議論にも波及する可能性がある。",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "AI関連の過熱に不安広がる　テキサスで18件のAI案件が遅延、データセンター計画の一時停止も相次ぐ",
+          "summary": "ブルームバーグによると、テキサスの電力網運営側が18件のAI関連プロジェクトを遅らせ、ローワンはテキサス州のデータセンター計画を一時停止した。Nscaleの計画停止を受けてキャタピラー株が下落するなど、AI設備投資の連鎖的な減速懸念が市場に広がっている。アジアでは台湾・韓国株がハイテク株安を主導し、ロイターはAI向け借り入れの膨張が信用市場を揺らし始めていると報じた。電力や資金面の制約がAI投資の持続性に影を落とす構図が強まっている。",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVlxZXJLMF9SaEVOblI4UnpZd3E5T1ZjMzFSSWVNeENBZXN6bjh3SEwtcVQydUNTSnZNdzN5WVZnX0J3eEhxU2hKZ3VBWVFwUlBKVDQtNXNtbjE1YVV3c1JMUktlajFnUGFxdHZFOEl1Ui10UmNfYUhyVWVQZ3Q2bHVLY2RrbmdXTlpGRElkQXFuNmlXX0FMcUR0Nl85c3dUOU5CVWVLcU5GOWMtbmZZSA?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "OpenAI、中国本土に初の子会社を設立　ロイター報道",
+          "summary": "ロイターによると、OpenAIが中国本土で初めてとなる子会社を設立した。米中のAI競争やチップ規制をめぐる緊張が続くなかでの動きであり、中国市場でのビジネス展開や事業体制づくりを視野に入れたものとみられる。ただし具体的な事業内容や提供サービスはsnippetからは不明で、今後の詳細開示が焦点となる。米国の対中規制や中国当局の生成AI規制との関係も注目される。",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "人気AIエージェント「Instinct」、iMessageからAndroidと独自アプリへ拡大　WhatsAppからの排除を前に",
+          "summary": "AIエージェントのInstinctが、iMessage中心の提供からGoogleメッセージ（RCS対応）と独自アプリへ展開を広げた。Googleとの提携により、新しいアプリを入れずにRCS経由で利用できる。WhatsAppでは、Twinなど他のAIエージェントも排除される流れにあり、Instinctも削除を前に独自アプリを用意した。汎用メッセンジャー上のAIエージェント提供がプラットフォーム側の方針に左右される現状と、事業者が自前の配信経路を持つ重要性を示している。",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-11"
+        }
+      ],
+      "outlook": "エヌビディアの販売モデル転換やAI投資への市場不安は、チップ規制と資金調達の両面でAIインフラ拡大のペースを左右しそうだ。一方でエージェントの配信経路をめぐる競争や社内外からの安全性への批判も強まり、成長と規律のバランスが引き続き焦点となる。",
+      "note": "OpenAIの中国子会社の記事はsnippetが見出しのみのため、要約は一般的な背景に留めている。"
+    },
     {
       "date": "2026-12-10",
       "items": [
