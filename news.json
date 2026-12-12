@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-11T20:28:58+09:00",
+  "updatedAt": "2026-12-12T20:46:54+09:00",
   "days": [
+    {
+      "date": "2026-12-12",
+      "items": [
+        {
+          "title": "OpenAI、新フラッグシップ「GPT-6.3 Astra」を発表　動画・音声をネイティブに理解",
+          "summary": "OpenAIは、より効率的な新フラッグシップモデル「GPT-6.3 Astra」の提供を開始した。従来は動画や音声を静止画とテキスト書き起こしに分解してから処理していたが、同モデルは初めて音声・動画を直接知覚して処理できるという。ロイターはアンソロピックに対抗する狙いだと報じている。マルチモーダル処理の簡素化により、リアルタイム対話や映像解析、エージェント用途での精度と応答性の向上が期待される。フロンティアモデル競争が一段と激化する中で、各社の差別化軸が入力形式の幅へ広がっていることを示す動きだ。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "source": "The Verge",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "title": "OpenAI、製品売上目標を42%下回る　ブルームバーグ報道",
+          "summary": "ブルームバーグによると、OpenAIは製品売上の目標を42%下回ったという。詳細は限られるが、巨額のインフラ投資や資金調達を進める同社にとって、収益化の遅れは投資家の見方に直結しかねない。AI関連の過熱や債務拡大への懸念が市場で語られる中、主要プレーヤーの収益進捗が注目されている。一方でGPT-6.3 Astraのような新モデル投入で巻き返しを図る構図もあり、成長期待と実際の売上のギャップが今後の焦点となりそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "title": "米政府がAIの「ソフト国有化」を模索　外国籍や私生活が機密審査の壁に",
+          "summary": "米当局がAI開発を事実上政府の管理下に置く「ソフト国有化」を検討していると、TechCrunchが伝えた。ただし最先端のAI研究者には外国籍の人や薬物使用歴、型破りな生活様式を持つ人も多く、機密情報取扱資格（セキュリティクリアランス）の取得が難しくなる可能性があるという。国家安全保障の観点から政府関与を強める動きと、人材獲得競争が激しい業界の実態との間に摩擦が生じる構図だ。政策が実現すれば、研究者の流出や開発体制に影響する可能性もある。",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "title": "暗号研究者らがOpenAI・アンソロピックに公開書簡　最新モデルへのアクセス制限の緩和を要請",
+          "summary": "暗号学者らが、OpenAIとアンソロピックに対し最新の高性能モデルへのアクセスを認めるよう求める公開書簡を出したと、The Registerが報じた。AIを使った暗号解析に新たな制限が設けられたことで、正当なセキュリティ研究が妨げられていると署名者は主張している。悪用防止とセキュリティ研究の両立という難題が浮き彫りになった。ポスト量子移行を急ぐ業界にとって、防御側の検証手段が制約される点が論点となる。",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+          "source": "The Register",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "title": "グーグルのSynthID Detector、C2PAメタデータの検出に対応",
+          "summary": "グーグルのAI生成物判別ツール「SynthID Detector」が、新たにC2PAコンテンツ認証情報も検出できるようになった。SynthIDは同社が開発した電子透かし方式で、AIによる生成や編集を示せるが、対応範囲が限られていた。C2PA対応により、AI生成・編集メディアをより多く検出でき、制作過程の背景情報も提示できるようになる。偽画像・偽動画が広がる中、業界標準の来歴情報と独自透かしを組み合わせて真正性の確認を強化する動きとして注目される。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "source": "The Verge",
+          "publishedAt": "2026-12-12"
+        }
+      ],
+      "outlook": "フロンティアモデルの機能競争が続く一方、OpenAIの売上未達報道に見られるように収益化と投資負担への視線は厳しさを増している。政府によるAI管理の強化や、暗号分野をはじめとする利用制限と研究の自由のバランスも、今後の主要な政策論点となりそうだ。",
+      "note": "一部のBloomberg記事はGoogleニュースの見出しのみで詳細が乏しく、要約は見出しから読み取れる範囲に限定しています。"
+    },
     {
       "date": "2026-12-11",
       "items": [
