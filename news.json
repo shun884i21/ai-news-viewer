@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-13T18:31:08+09:00",
+  "updatedAt": "2026-12-14T18:56:06+09:00",
   "days": [
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "title": "エヌビディアの不祥事が事業モデルを変える　フアン氏、先端AIシステムの直販停止を議会に説明",
+          "summary": "ジェンスン・フアンCEOは米議員に対し、特定の顧客には先端AIシステムを直接販売せず、自社が保有・運用する形に切り替えると説明した。これによりエヌビディアは顧客の運用に前例のない監督権限を持つことになる。チップ密輸問題への対応として、販売から提供へという事業モデルの転換が進む形だ。別報道では、非公開の証言が下院情報委員会の議員を激怒させたとされ、議会の追及は続いている。チップ輸出管理の実効性が問われる局面で、業界全体のGPU流通にも影響が及びそうだ。",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "source": "Wired",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "アンソロピック、49万人のClaudeユーザーに調査　最大の要望は「AIの安全性」",
+          "summary": "アンソロピックはClaudeとClaude Codeのユーザー49万74人を対象に、AIが生活にどう影響したか、同社に何を望むかを尋ねた。結果、最も多かった要望はAIの安全性だったという。これだけ大規模な利用者調査は異例で、ユーザーがAI企業に求める優先事項を示す材料になる。安全性をめぐる立法や業界内の議論が続くなか、利用者の声が企業の方針や政策論争に影響する可能性がある。",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "AIでハードウェア費用が1年で3倍に　ウィキメディア財団が窮状を訴え",
+          "summary": "ウィキメディア財団は、AIの影響でハードウェア費用が1年で3倍になったと訴えた。大手の営利企業ですら、巨大テック企業とのハードウェア調達競争に苦戦する世界になっていると警告している。AI需要によるサーバーやGPU、メモリなどの逼迫が、非営利の公共インフラにまでコスト負担を及ぼしている実態を示す。AIブームの副作用が、オープンな知識基盤の運営を圧迫しかねない点で重要だ。",
+          "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+          "source": "The Register",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "MetaとエヌビディアがPyTorch学習を高速化　ソフトウェア最適化だけで最大2倍",
+          "summary": "MetaとエヌビディアはPyTorchでの学習性能を高める共同取り組みを発表し、Metaのモデル「Muse」向けにソフトウェア最適化だけで最大2倍の性能向上を実現したとしている。最新世代のVera Rubin GPUでは最大4倍の性能が見込まれるという。ハードウェア調達が逼迫する中、同じ計算資源から多くの成果を引き出す手法として注目される。オープンなフレームワーク上での改善は、他の開発者にも波及する可能性がある。",
+          "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+          "source": "The Register",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "title": "ChatGPTで医師の予約が可能に　Zocdocと連携",
+          "summary": "ChatGPTのアプリ内から、Zocdocとの連携を通じて医師の診察予約ができるようになった。専門家の助言に反して、人々がAIを医療判断の参考にしている現状を受け、企業側が利用者の実際の行動に合わせて機能を提供する動きだ。チャットボットが情報提供にとどまらず、予約という具体的な行動まで担う例として、エージェント化の流れを象徴する。一方で、医療分野でのAI利用には精度や責任の所在といった課題も残る。",
+          "url": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
+          "source": "ZDNET",
+          "publishedAt": "2026-12-11"
+        }
+      ],
+      "outlook": "エヌビディアをめぐる議会の追及とチップ流通の再設計、AIによるハードウェア需給の逼迫は当面続く見通しです。利用者が安全性を強く求める中、規制論議と企業の対応が並行して進むでしょう。一方、ChatGPTの医療予約のように、AIが実世界の行動を担う領域も着実に広がりそうです。",
+      "note": "候補の多くが既出ニュースと重複していたため、既出でない記事から選定しました。要約は各記事のsnippetに基づいており、詳細部分は一般的な表現に留めています。"
+    },
     {
       "date": "2026-12-13",
       "items": [
