@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-19T10:07:29+09:00",
+  "updatedAt": "2026-12-20T09:39:03+09:00",
   "days": [
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "title": "アンソロピック、AI研究向けのClaude安全策を拡大　「安全か、競合潰しか」の議論も",
+          "summary": "アンソロピックはAI研究に関わるClaudeの利用に対する安全策を拡大した。同社自身が「この方針は不評だろう」と認めている。TechCrunchは、この制限が安全のためなのか、競合他社の研究を妨げる狙いなのかが議論になっていると伝えた。最先端モデルを自社の研究加速に使われることへの警戒と、競争上の囲い込みの境界が問われている。別の記事では、同社が開発ペースの抑制を求める一方、ウォール街は兆ドル規模の売上を見込んで加速に賭けているという構図も報じられた。",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-20"
+        },
+        {
+          "title": "FAA内部告発者「AI導入で管制官は混乱と不満」　新ツールSMARTが飛行安全を脅かすと主張",
+          "summary": "連邦航空局（FAA）の管制官が、AIツール「SMART」システムの「性急な導入」により同僚たちが「混乱し不満を抱えている」と内部告発した。Bloombergはこの告発を、新しいAIツールが飛行の安全を危うくするとの主張として報じている。またロイターは、NYT報道としてFAA幹部が管制業務の一部をAIに担わせるよう推進していると伝えた。人命に直結する重要インフラでのAI導入の進め方が、安全性と現場の信頼の観点から問われる事態となっている。",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-20"
+        },
+        {
+          "title": "OpenAI「研究者でもAIの判断内容が分からないことが多い」　重要な選択でも",
+          "summary": "ロイターによると、OpenAIは自社の研究者が、社内で使うAIツールが下した判断の内容を、重要な選択であっても把握できないことが多いと述べた。AIエージェントが研究や開発の現場で自律的に動く場面が増えるなか、人間による監督や監査の難しさを同社自身が認めた形だ。透明性や解釈可能性の確保が、安全なAI運用の中心的な課題であることを改めて示している。詳細な技術的内容は限られるが、監督手法の整備を求める議論に影響しそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "title": "EFF、グーグルにAI検索の無効化を全員へ開放するよう要求　AI要約を消す拡張機能も公開",
+          "summary": "電子フロンティア財団（EFF）は、グーグル検索のAI機能を誰でもオフにできるようにすべきだと求めた。あわせて、GoogleやBingからAI生成の要約を取り除く無料のブラウザ拡張機能を公開した。背景には、グーグルが学校向け製品ではAI概要を無効化できるようにした経緯があり、一般ユーザーにも同じ選択肢を与えるべきだという論点がある。AI機能の強制的な組み込みに対するユーザーの選択権をめぐる議論が広がっている。",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "title": "シューマー氏「AIのガードレールが新議会で民主党の最優先課題に」",
+          "summary": "ロイターによると、シューマー上院民主党院内総務は、AIへのガードレール（安全規制）の整備が新しい議会での民主党の議題の筆頭になると述べた。最先端AIの開発ペースや安全性をめぐる議論が政界で強まるなか、連邦レベルでの立法の動きが来年に本格化する可能性を示す。業界の自主的な取り組みに頼らず法的な枠組みを求める声が高まっている状況を反映しており、企業の開発・公開戦略にも影響しうる。",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-19"
+        }
+      ],
+      "outlook": "来年に向け、AIの安全性と開発ペースをめぐる議論は、企業の自主規制、議会の立法、現場での導入の三方向で同時に強まりそうです。FAAの事例のように重要インフラでの性急なAI導入は反発を招きやすくなっています。モデル提供側によるアクセス制限が安全策なのか競争戦略なのかという論点も、今後の規制論議の焦点になりそうです。",
+      "note": "要約はsnippet（見出し中心）に基づくため、Reuters・Bloomberg記事など詳細が不明なものは一般化した表現にとどめています。アンソロピックの1件目は、同日のウォール街関連記事（既出ではない別記事）の内容を補足として含めています。Anthropicの生物学助成は既出のため除外しました。"
+    },
     {
       "date": "2026-12-19",
       "items": [
