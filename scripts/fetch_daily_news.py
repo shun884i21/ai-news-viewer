@@ -15,6 +15,7 @@ GitHub Actions のクラウド上で動く想定（PC不要）。
   ANTHROPIC_API_KEY       … Claude API キー（フォールバック用）
   NEWS_MODEL              … 任意。API時のモデル（既定: claude-sonnet-4-6）
   NEWS_CLI_MODEL          … 任意。CLI時のモデル（既定: sonnet）
+  NEWS_DATE               … 任意。配信対象の日付（既定: 朝5時区切りの当日）
   NEWS_BACKEND            … 任意。"cli"/"api" を強制指定（既定: 自動判定）
 """
 
@@ -53,6 +54,19 @@ FEEDS = [
 AI_HINTS = ("ai", "artificial intelligence", "openai", "anthropic", "claude", "gpt",
             "llm", "nvidia", "deepmind", "gemini", "model", "chatbot", "machine learning",
             "agent", "chip", "data center", "datacenter")
+
+
+def news_day(now=None):
+    """配信対象の日付。朝5時を1日の区切りにする（起動が深夜0時を過ぎても前日分として扱う）。"""
+    now = now or datetime.datetime.now(JST)
+    return (now - datetime.timedelta(hours=5)).strftime("%Y-%m-%d")
+
+
+def is_needed(day):
+    """その日の配信がまだ無ければ True。news.json が読めないときは例外で止める。"""
+    with open(NEWS_PATH, encoding="utf-8") as f:
+        days = json.load(f)["days"]
+    return not any(d.get("date") == day and d.get("items") for d in days)
 
 
 def norm_url(u):
@@ -304,7 +318,11 @@ def update_news_json(day_entry, today):
 
 
 def main():
-    today = datetime.datetime.now(JST).strftime("%Y-%m-%d")
+    today = os.environ.get("NEWS_DATE") or news_day()
+    if "--check" in sys.argv:
+        print(f"day={today}")
+        print(f"needed={'true' if is_needed(today) else 'false'}")
+        return
     pool = gather()
     if not pool:
         raise SystemExit("[error] 候補記事が0件。RSS取得に失敗した可能性。")
