@@ -1,6 +1,12 @@
 // オフライン閲覧（PWA）：オンライン時は最新を取得し、失敗時のみキャッシュを使う
-const CACHE = "ai-news-v5";
-const ASSETS = ["./index.html", "./app.js", "./manifest.json", "./icon.svg"];
+const CACHE = "ai-news-v6";
+const ASSETS = ["./index.html", "./app.js", "./art.js", "./manifest.json", "./icon.svg"];
+
+// news.json は毎回ちがうクエリ付きで取得されるため、クエリを外した1つのキーで保存する（溜まり続けるのを防ぐ）
+const keyFor = (req) => {
+  const u = new URL(req.url);
+  return u.pathname.endsWith("/news.json") ? u.origin + u.pathname : req;
+};
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
@@ -12,21 +18,17 @@ self.addEventListener("activate", (e) => {
   );
 });
 self.addEventListener("fetch", (e) => {
-  if (e.request.method !== "GET") return;
-  // ネットワーク優先：最新を取りに行き、成功したらキャッシュ更新。失敗時はキャッシュへ。
+  if (e.request.method !== "GET" || !e.request.url.startsWith("http")) return;
   e.respondWith(
     fetch(e.request)
       .then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
+        if (res.ok || res.type === "opaque") {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put(keyFor(e.request), copy)).catch(() => {});
+        }
         return res;
       })
-      // オフライン時：まず完全一致、無ければクエリ無視で探す（news.json?ts のキャッシュバスター対策）、
-      // それも無ければ最後にindex.htmlを返す。
-      .catch(() =>
-        caches.match(e.request).then((hit) =>
-          hit || caches.match(e.request, { ignoreSearch: true }).then((h2) => h2 || caches.match("./index.html"))
-        )
-      )
+      .catch(async () => (await caches.match(keyFor(e.request)))
+        || (e.request.mode === "navigate" ? caches.match("./index.html") : Response.error()))
   );
 });
