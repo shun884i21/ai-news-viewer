@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-22T12:12:17+09:00",
+  "updatedAt": "2026-12-23T09:34:44+09:00",
   "days": [
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "title": "グーグル、AI検索でサイト訪問者が「大幅に減少」と認める　ブログ記事はその後削除",
+          "summary": "グーグルが、AI検索機能によって情報の引用元であるメディアやウェブサイトへの訪問者が「はるかに少なく」なっていると認めた。12月15日付のGoogle Cloudのブログ記事に記されていたもので、記事は現在削除されている。AI要約がサイトへの流入を奪うという懸念はパブリッシャーの間で根強く、当事者側の記述が確認された意味は大きい。コンテンツの対価や表示方法をめぐる交渉、規制当局の議論に影響する可能性がある。",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "source": "The Verge",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "title": "OpenAI、防御担当者向けに制限を緩和　新サイバーセキュリティモデルを公開",
+          "summary": "OpenAIは、防御側がシステムの脆弱性をより早く修正できるようにする新しいサイバーセキュリティ向けモデルを公開し、専門家に対するモデルの利用制限を緩めた。背景には、制限が厳しく業務に支障があるという企業からの不満がある。高性能AIは攻撃への悪用が懸念される一方、縛りすぎれば防御側が後れを取りかねない。安全対策と実用性の線引きをどこに置くかは、各AI企業に共通する課題となっている。",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "title": "Anthropicのパッチ報告書、Claudeの修正能力は向上も防御側はなお手一杯",
+          "summary": "Anthropicがオープンソースの脆弱性修正に関する新たな報告を公表した。Claudeはバグを見つけるだけでなく、まともな修正パッチを書く能力も高めているという。一方で最新の数値は、防御側が依然として大量の欠陥に圧倒されていることを示している。AIで発見のペースが上がるほど、検証と適用が追いつかなければリスクは残るため、オープンソースを支える人手や体制の強化が今後の焦点になりそうだ。",
+          "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+          "source": "Wired",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "title": "Grammarly、AI「専門家レビュー」の無断氏名使用訴訟で和解　最大350万ドル支払いへ",
+          "summary": "Grammarlyの親会社Superhumanは、AI機能「Expert Review」をめぐる訴訟で、300万〜350万ドルを支払って和解することに合意した。この機能は、The Vergeのスタッフを含む専門家の名前を許可なく使っていた。集団訴訟はジャーナリストのジュリア・アングウィン氏が今年起こしたもの。実在する人物の名前や権威をAI製品に利用する行為に金銭的な代償が生じた例として、他社の製品設計にも影響を与えそうだ。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "source": "The Verge",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "title": "Metaの「Muse」にインドで独禁法の申し立て　WhatsAppで競合AIの排除を問題視",
+          "summary": "インドの非営利団体が同国の競争規制当局に対し、競合のAIアシスタントの利用が認められない限り、WhatsApp上でのMetaの「Muse」を差し止めるよう求めた。Museは登場から数日で早くも反トラスト上の異議に直面した形だ。争点は、巨大なメッセージ基盤を持つ企業が自社AIを優遇してよいのかという点にある。当局の判断次第では、プラットフォーム上でのAIアシスタントの開放をめぐる議論が他国にも広がる可能性がある。",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-22"
+        }
+      ],
+      "outlook": "AIの普及に伴い、検索流入、氏名の利用、プラットフォームでの競争といった既存の権益との摩擦が、訴訟や当局への申し立てとして表面化しています。サイバー分野では、防御側への機能開放と悪用防止の両立に加え、AIが見つける大量の脆弱性を実際に直しきれる体制づくりが問われそうです。年明け以降は、各国の競争当局の動きと、AI企業の利用制限の見直しに注目が集まります。",
+      "note": "要約は候補記事の見出しと抜粋に基づいており、本文は確認していません。"
+    },
     {
       "date": "2026-12-22",
       "items": [
