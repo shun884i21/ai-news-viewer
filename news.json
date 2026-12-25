@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-25T07:03:42+09:00",
+  "updatedAt": "2026-12-26T08:04:06+09:00",
   "days": [
+    {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "title": "韓国、旅行者86万人分の情報流出を公表　AIを使ったハッキングの疑い",
+          "summary": "韓国は、旅行者約86万人分のデータがハッキングで流出したと明らかにした。攻撃にはAIが使われた疑いがあるとされる。AIは脆弱性の探索や侵入作業を効率化できるため、サイバー攻撃の速度と規模が増すことが以前から懸念されてきた。旅行者の情報は、なりすましや詐欺に悪用されるおそれがある。AI利用の実態が裏付けられれば、公的機関や旅行関連のシステムで防御体制の見直しを求める声が強まりそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-25"
+        },
+        {
+          "title": "オランダの裁判所、Metaにスマートグラスの販売停止を命令",
+          "summary": "オランダの裁判所は、Metaに対し国内でのスマートグラス販売を停止するよう命じた。裁判官は、周囲にいる人のプライバシーを守る対策が不十分で、カメラ映像の処理がEUの一般データ保護規則（GDPR）に違反すると判断した。スマートグラスはAIを日常で使う端末として注目されているが、撮られる側の同意をどう確保するかが課題だった。同じGDPRが適用される他の欧州諸国にも議論が広がる可能性があり、AI搭載ウェアラブル全体の設計に影響しうる。",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "source": "The Verge",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "title": "Meta社員、AI回答が出版社の集客を奪うリスクを認識　訴訟資料で判明",
+          "summary": "Entrepreneur誌がMetaを訴えた著作権訴訟で、黒塗りが外された書面が公開され、Meta社員の発言が直接引用された。社員らは、AIの回答が学習元サイトから読者を奪うおそれを議論していた。ある社員は、利益を分け合わないまま相手のコンテンツの恩恵を受けていると認めていた。AI企業による無断学習と出版社への影響は各地で争われている。社内の認識を示す発言は、フェアユースの判断や対価支払いをめぐる交渉に影響する可能性がある。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "source": "The Verge",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "title": "教皇と英国王、クリスマスのメッセージでAIに警鐘",
+          "summary": "教皇レオ14世はクリスマスにあたり、AIと世界各地の戦争をめぐって「目を覚ます」よう呼びかけた。英国のチャールズ国王もクリスマスのメッセージで、AIが人間性を覆い隠すようなことがあってはならないと警告した。宗教と王室を代表する立場の2人が、年末の重要な演説でそろってAIを取り上げた形だ。AIの影響が技術や経済の枠を超え、社会の価値観に関わる問題として受け止められていることを示している。規制をめぐる世論にも影響を与えそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-26"
+        },
+        {
+          "title": "パロアルトネットワークス、Terra Securityを買収へ　AIによる攻撃に備え",
+          "summary": "サイバーセキュリティ大手のパロアルトネットワークスは、Terra Securityを買収すると発表した。AIを使う攻撃者に悪用される前に、企業が自社の欠陥を修正できるよう支援するのが狙いだ。AIの進化で脆弱性が見つかって攻撃に使われるまでの時間が縮まると懸念され、防御側には対応の高速化が求められている。大手がこの分野の企業を取り込むことで、AI時代の脆弱性対策をめぐる製品競争や業界再編が一段と進む可能性がある。",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-24"
+        }
+      ],
+      "outlook": "AIを悪用した攻撃への警戒が高まり、防御側では対策の自動化と企業買収がさらに進むとみられます。プライバシーや著作権の分野では、裁判所の判断や訴訟で明らかになる社内資料が、AI製品の設計や事業モデルを左右する場面が増えそうです。教皇や国王の発言に表れた社会的な懸念が、2027年の各国の規制論議にどう反映されるかも注目点です。",
+      "note": "韓国の情報流出と、教皇・英国王のメッセージは、候補記事に見出し程度の情報しかないため、詳細は元記事で確認してください。韓国の件でのAI利用は、現時点では「疑い」の段階です。Anthropic社内のAIエージェント運用に関する記事は、既報のMETR報告と重なる可能性があるため除きました。"
+    },
     {
       "date": "2026-12-25",
       "items": [
