@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-27T05:59:19+09:00",
+  "updatedAt": "2026-12-28T05:47:55+09:00",
   "days": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "title": "中国の決済会社50社超にAI悪用のサイバー攻撃　財新報道",
+          "summary": "中国の決済会社50社超がAIを使ったハッキング攻撃を受けたと、中国メディアの財新が報じ、ロイターが伝えた。ブルームバーグによると、攻撃はクリスマスイブに起き、決済アカウントが被害を受けた。アジア太平洋では個人情報の流出も相次いでおり、地域全体で警戒が高まっている。お金を直接扱う決済インフラが狙われたことは、AIを悪用した攻撃の脅威が金融の中枢に及びうることを示す。金融機関には監視や不正検知の強化が一段と求められそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-27"
+        },
+        {
+          "title": "グーグル、Geminiが暗号技術を弱めないよう安全策を追加へ",
+          "summary": "グーグルは、同社のAI「Gemini」が暗号技術を弱体化させることを防ぐため、安全策（ガードレール）を追加すると表明した。暗号は通信や決済、個人情報の保護を支える基盤で、弱められれば影響は広範囲に及ぶ。一方、安全を理由にAIの能力を制限する判断は、正当な開発や研究の妨げにもなりうるため、テック企業にとって難しい選択だ。高性能化するAIにどこまで作業を許すのかという線引きが、各社の重要な課題になっている。",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-28"
+        },
+        {
+          "title": "SKハイニックス、次世代AIメモリー「HBM4E」の生産を開始",
+          "summary": "韓国のSKハイニックスが、次世代の広帯域メモリー「HBM4E」の生産を始めた。ブルームバーグは早期の生産開始と伝えており、ロイターはサムスン電子との競争が激しくなっていると報じている。HBMはAI向け半導体の性能を左右する中核部品で、供給力と世代交代の速さが受注に直結する。先行して量産体制を整えられるかは、両社の勢力図に加え、AIチップの供給やデータセンター投資の進み方にも影響しそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-27"
+        },
+        {
+          "title": "中国の工業利益が14.8%増　AI需要の継続が下支え",
+          "summary": "中国の工業企業の利益が14.8%増加したと、ブルームバーグが報じた。背景には、AI関連の需要が続いていることがある。AIブームの恩恵がソフトウェアや半導体設計にとどまらず、製造業の収益にも及んでいることをうかがわせる動きだ。米国が対中AIチップ規制を強めようとするなか、AI需要が中国経済をどこまで支えられるかが注目される。一方で、特定分野の需要に頼る成長は、投資が減速した場合の反動にも注意が必要だ。",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3FPeGhmOXJmSVdGcTVQc3A1MWk3NlNtYlgxOE84am43SDBIRTJpN0RKNFEyeGM5cjdrRUo3WVVSTzRvT2xyR1ZqZkFtdldRbGhzVHFQMVZNTnU1SW1LRm9MdFBWc2pBRzhJSnlJaEVDcGtpSFpFMnE3dndSNWZmZzB3cGxBSW00eHc1OWhEcV9ibWMza1hJbll1LTJWcmhxZXZHcEhkS2tMTm41OXp1cExfbGs?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2026-12-27"
+        },
+        {
+          "title": "グーグル、Geminiの「Gems」を「スキル」へ移行　無料でも利用可能に",
+          "summary": "グーグルのAI「Gemini」で、利用者が用途に合わせて設定できる「Gems」機能が「スキル」へと変わりつつあると、Wiredが報じた。有料プランに加入していない利用者も無料で使える。よく使う指示や作業手順をまとめておけば、毎回同じ説明を入力する手間を減らせる。AI各社の競争は、モデルの性能だけでなく、日常の作業にどれだけ合わせて使えるかにも広がっている。無料開放により、こうしたカスタマイズが一般の利用者にも定着する可能性がある。",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+          "source": "Wired",
+          "publishedAt": "2026-12-26"
+        }
+      ],
+      "outlook": "2027年に向けて、AIを悪用した攻撃への備えが金融をはじめとする重要インフラの急務になりそうです。開発企業には、暗号のような社会基盤に関わる領域で、AIの能力をどこまで制限するかの判断が一層問われます。半導体では次世代メモリーの競争が加速し、AI需要が各国の産業収益を左右する度合いも強まるとみられます。",
+      "note": "要約は候補記事の見出しと短い抜粋をもとに作成しており、本文は確認していません。背景や影響の記述には一般的な解説を含みます。中国の工業利益14.8%増は、対象期間が抜粋に示されていないため記載していません。"
+    },
     {
       "date": "2026-12-27",
       "items": [
