@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-28T05:47:55+09:00",
+  "updatedAt": "2026-12-29T11:32:04+09:00",
   "days": [
+    {
+      "date": "2026-12-29",
+      "items": [
+        {
+          "title": "トランプ氏、対中AIチップ規制法案への署名を拒否　成立は容認へ",
+          "summary": "トランプ大統領は、中国による先端AIチップの入手を制限する輸出管理法案に署名しない一方、法律として成立することは認めると表明した。SNSへの投稿では法案を「誤った方向」と批判し、関係に深刻な打撃を与えると主張した。署名に向かうとされた従来の見通しからの転換となる。政権が反対姿勢を示すなかで規制が法制化されるため、今後の運用と中国の対抗措置が、半導体供給や米中関係を左右する焦点になる。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "source": "The Verge",
+          "publishedAt": "2026-12-29"
+        },
+        {
+          "title": "中国、AI法案を最高立法機関に提出　初回審議へ",
+          "summary": "中国で、AIに関する法律の草案が最高立法機関に提出され、初回の審議にかけられると新華社が伝えた。ロイターが報じたもので、AIのルール作りを法律の段階で進める動きとなる。中国は米国の半導体規制を受けながらAIの開発と活用を急いでおり、法案が産業振興と安全管理の線引きをどう定めるかが注目される。成立すれば、中国で事業を展開する国内外の企業に影響が及ぶ可能性がある。今後の審議で示される具体的な条文が焦点だ。",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-28"
+        },
+        {
+          "title": "AI開発に「速度制限」は可能か　指標「パープレキシティ」に注目",
+          "summary": "最先端AIモデルの能力を測り、開発の速度を抑える手段として、「パープレキシティ」という指標が議論されている。これは言語モデルが次の単語をどれだけうまく予測できるかを示す尺度で、TechCrunchによるとOpenAIは速度制限に役立つ可能性があるとみている。ただし正確な測定は見かけほど単純ではなく、研究者は見落としが生じうる点を指摘する。AIの安全規制には客観的な物差しが欠かせないだけに、指標の信頼性が問われる。",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-29"
+        },
+        {
+          "title": "英当局、AIエージェントに銀行情報を渡さないよう消費者に注意喚起",
+          "summary": "英国の監督当局が消費者に対し、AIエージェントに銀行口座などの情報を教えないよう呼びかけたと、ロイターが報じた。AIエージェントは利用者に代わって買い物や手続きを進める仕組みとして広がりつつあるが、金融情報を預ければ不正利用や損失につながる恐れがある。便利さが先行するなか、当局が具体的な利用上の注意を示した点は重要だ。今後はサービス事業者の安全対策や、被害が出た場合の責任の所在も議論になりそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-29"
+        },
+        {
+          "title": "仏ミストラルAI、11月にサイバー攻撃被害　AFP報道",
+          "summary": "フランスのAI企業ミストラルAIが、11月にサイバー攻撃を受けていたとAFP通信の情報としてブルームバーグが報じた。同社は欧州を代表する生成AI開発企業で、米中勢に対抗する存在として注目されている。AIを悪用した攻撃への警戒が世界で高まるなか、AI開発企業そのものも標的になることを示す事例といえる。モデルや顧客データを扱う企業には、防御体制の強化と被害情報の適切な開示が一段と求められる。",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2026-12-28"
+        }
+      ],
+      "outlook": "米国の対中チップ規制が法律となる見通しとなり、中国の対抗措置とAI法案の審議が2027年初めの焦点になりそうです。あわせて、AIの能力を測る指標づくりや、エージェント利用時の消費者保護、AI企業自身のセキュリティ対策など、実効性のある安全策が問われる局面が続くとみられます。",
+      "note": "中国のAI法案、英当局の注意喚起、ミストラルAIの件は、候補情報が見出しのみのため、要約の背景説明は一般的な内容にとどめています。詳細は元記事で確認してください。チップ規制法案は12月25日配信分の続報で、署名せずに成立を容認するという新展開に絞っています。"
+    },
     {
       "date": "2026-12-28",
       "items": [
