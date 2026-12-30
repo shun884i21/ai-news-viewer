@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-30T09:50:07+09:00",
+  "updatedAt": "2026-12-31T07:14:44+09:00",
   "days": [
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "title": "マスク氏、SpaceXとTeslaでAnthropicを遮断と表明　SpaceXの利用はその後復旧",
+          "summary": "イーロン・マスク氏は、「汚染されたデータ」をめぐる対立を理由に、SpaceXとTeslaでAnthropicを遮断したと述べた。Bloombergは、その後SpaceXのAnthropicへのアクセスが復旧したとのマスク氏の発言を伝えている。対立の詳しい中身やTesla側の扱いは、見出しからは確認できない。企業が外部のAIモデルに業務を頼る中、提供元との争いで利用が突然止まりうることを示す事例で、調達先の分散やデータの扱いが改めて課題になりそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-31"
+        },
+        {
+          "title": "Anthropicにも同時期に不正侵入の試み　グーグルのコード流出と重なる",
+          "summary": "グーグルのGeminiのコードが盗まれた事件とほぼ同じ時期に、Anthropicもハッキングの試みを受けていたと、ロイターが関係者の話として独占報道した。Anthropicへの試みは失敗に終わったという。グーグルの事件については、FBIが捜査しているとも報じられている。両者の関連は見出しからは分からない。ただ、最先端AIのモデルやコードが攻撃者の標的になっていることがうかがえ、開発企業の防御体制や政府の関与を問う議論が強まる可能性がある。",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-31"
+        },
+        {
+          "title": "Nvidiaが育てた「ネオクラウド」、2027年は波乱の見通し",
+          "summary": "Nvidia製チップを購入し、AI企業に計算資源を貸し出す「ネオクラウド」業界が、2027年に波乱の局面を迎えそうだとThe Vergeが報じた。この業界はNvidiaの手厚い支援で拡大してきた経緯があり、同社はCoreWeave、Crusoe、Lambda、Nebiusなどに出資している。同メディアは、Nvidiaがこうした企業を置き去りにする可能性を指摘する。AI向けの計算基盤を支える資金の流れが変われば、開発企業の調達や投資家の判断にも影響が及びうる。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "source": "The Verge",
+          "publishedAt": "2026-12-30"
+        },
+        {
+          "title": "AIへの警告を受け、世界の暗号技術を置き換える動きが加速",
+          "summary": "AIがもたらすリスクへの警告をきっかけに、世界で使われている暗号技術を置き換えようとする動きが強まっていると、Bloombergが報じた。暗号は通信、金融取引、個人認証などを支える土台で、弱点が見つかれば影響は社会全体に及ぶ。AIによる脆弱性の発見が速まる中、破られる前に備える必要性が意識されているとみられる。移行には多くのシステムの改修が必要になるため、企業や政府にとって時間と費用のかかる課題となりそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONllxSjhsVi1ReUNTZzUyUWF0SkEyUjl2TkpGbldhN1ZmS3lvLWUwOFlJazE4MkZCOGtjNDktdVQxU1NkNzRqS2piWTNGeDVNXy1tX092NGZVNTh5OG01XzBJemtFcC1sVFprekRsLWRjWk1iemtxRmdzay1uMUZhMlZvLXN3WU9RSEFmd2o4ekZIeGV1d3U2a1hfS0RlSEJDTmNEMVZhd25iZk9qTG56cXdtQQ?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2026-12-31"
+        },
+        {
+          "title": "米NRG、テキサスに32億ドルの発電所建設へ　AI大手と15年契約",
+          "summary": "米電力会社NRG Energyが、AI向けの大規模クラウド事業者（ハイパースケーラー）との15年契約に基づき、テキサス州に32億ドルを投じて発電所を建設すると、ロイターが報じた。相手企業の名前は見出しからは分からない。AI用データセンターは大量の電力を消費するため、電源の確保が事業拡大の制約になっている。長期契約で発電設備を新設する手法は、AI投資が電力インフラにまで広がっていることを示す動きといえる。",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHdaOHpmUElXU2Uzc1lOeEdHWEVmRnZpYk16YjhnbEdMcmZzd1kwT05VMTZPbkZyS1NpVjhYbEVqUkxMOEZvV2FXcDlvTGxReF9SUEdKa0pUUHZyUXZoM2hDcXNGU0djNWhzdXFSNk8xZ2RMbG9DbzQxam9tTE80T3hTaDRrRDNycHJTYjJoUGd2di1ybHhwVVQ3VENBWWRIZUhsLVlvOEFnUmdVTHc?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-31"
+        }
+      ],
+      "outlook": "2027年に向けて、AIの競争はモデルの性能だけでなく、安全な運用と供給基盤の安定が問われる局面に入りそうです。開発企業への攻撃や暗号の移行といったセキュリティ対応は、優先度が一段と高まるとみられます。一方、提供元との対立、ネオクラウドの資金繰り、電力の確保は、AIの利用と拡大を左右する要因として注視が必要です。",
+      "note": "Reuters・Bloombergの記事は候補に見出ししかないため、要約の背景説明は一般的な内容にとどめています。特にマスク氏とAnthropicの対立は、経緯や対象範囲を原文で確認してください。Anthropicへの侵入の試みは、既報のグーグル不正侵入に関連する新展開として取り上げました。"
+    },
     {
       "date": "2026-12-30",
       "items": [
