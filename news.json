@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-29T11:32:04+09:00",
+  "updatedAt": "2026-12-30T09:50:07+09:00",
   "days": [
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "title": "グーグルに不正侵入、Geminiの2モデルのコードが盗まれる",
+          "summary": "グーグルは、ハッカーによるデータ侵害で、AI「Gemini」の2つのモデルのコードが盗まれたと明らかにした。The Registerによると、FBIが捜査に乗り出したと報じられている。最先端モデルの技術は各社の競争力の中核であり、大手でも流出を防ぎきれなかった意味は大きい。盗まれたコードが悪用されたり競合に渡ったりする懸念に加え、AI企業の防御体制や安全保障上の管理を問う議論が強まる可能性がある。",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-30"
+        },
+        {
+          "title": "マスク氏やアルトマン氏ら、米下院のAI公聴会で証言へ",
+          "summary": "イーロン・マスク氏、サム・アルトマン氏、マーク・ザッカーバーグ氏、ダリオ・アモデイ氏らAI大手のトップが、米下院のAI公聴会で証言する見通しとなった。背景には、規制強化を目指す民主党の動きがある。同党は中間選挙でAIやデータセンターへの不安を踏まえ、大手テックの責任追及を訴えてきた。1月3日に始まる新議会で公約が実行段階に入るため、公聴会は今後の米国のAI規制の方向性を占う重要な場となりそうだ。",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-30"
+        },
+        {
+          "title": "MetaのAI責任者、非公開の場で「人間が働かない社会」を予測",
+          "summary": "Metaで AI部門を率いるアレクサンドル・ワン氏が、今年開かれた非公開イベントで起業家らに対し、AIはいずれ人間の能力を「明らかに」上回ると語っていたことが分かった。ニューヨーク・タイムズが入手した録音を基にした報道で、同氏は人間を「愚か」と表現し、AI後の社会では人間が働かなくなるとの見方も示したという。同社が対外的に打ち出してきた明るいAI像との落差が指摘されており、雇用不安や企業の説明姿勢をめぐる批判が高まる可能性がある。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "source": "The Verge",
+          "publishedAt": "2026-12-30"
+        },
+        {
+          "title": "PlayStation、利用者の個人データを数カ月前からAI学習に利用か",
+          "summary": "ソニーが、PlayStationアカウントから自動収集した個人データを、ここ数カ月にわたり自社AIの学習に使っていた可能性があるとThe Vergeが報じた。利用者に規約の変更が通知されたのは先週になってからで、周知より先に利用が始まっていた恐れがある。ゲーム機は利用履歴などのデータが蓄積しやすく、利用者は多い。事前の説明や同意のあり方が問われ、各社のAI学習向けデータ利用に対する監視が一段と強まる可能性がある。",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "source": "The Verge",
+          "publishedAt": "2026-12-29"
+        },
+        {
+          "title": "アント系AI企業Robbyant、8億4000万ドルを調達",
+          "summary": "中国の金融テック大手アント・グループが設立したAI企業Robbyantが、資金調達ラウンドで8億4000万ドルを調達した。同社はロボットなど現実世界で動く「身体性AI」の分野を手がけている。大型の調達は、AIへの投資がチャットボットなどのソフトウェアにとどまらず、物理的な機械を動かす領域にも広がっていることを示す。米中のAI競争が続くなか、中国勢がロボット向けAIの開発を加速させるかが注目される。",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-29"
+        }
+      ],
+      "outlook": "2027年は、AIの急速な進化に対して安全対策と統治が追いつくかが大きな焦点になりそうです。米議会の公聴会では、モデル技術の流出、個人データの学習利用、雇用への影響といった論点が取り上げられる可能性があります。一方で投資はロボットなど現実世界の領域へ広がっており、規制の議論と開発競争が並行して加速するとみられます。",
+      "note": "Reutersの記事は候補データが見出しのみのため、要約の背景説明は一般的な内容にとどめています。Robbyantが身体性AIを手がけるという説明は、候補記事にはない既存知識による補足です。グーグルの件で盗まれたと報じられているのは「コード」で、モデルの重みが流出したかは候補情報からは確認できません。"
+    },
     {
       "date": "2026-12-29",
       "items": [
