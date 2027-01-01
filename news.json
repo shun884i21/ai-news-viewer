@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2027-01-01T09:49:34+09:00",
+  "updatedAt": "2027-01-02T08:52:26+09:00",
   "days": [
+    {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "title": "米下院の次期議長ジェフリーズ氏、AI開発の一時停止を要請と報道",
+          "summary": "米下院の次期議長となる民主党のジェフリーズ氏が、AI開発の一時停止を求めたと、英FT紙の報道としてロイターなどが伝えた。議会指導部の中枢に立つ人物が開発そのものの停止に言及したとされる点で、注目度は高い。AIの安全性への懸念が強まるなか、今後の議会審議や規制論議、開発企業の事業計画に影響する可能性がある。ただし、停止の対象や期間、実現の手段は、見出し情報からは分からない。",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2027-01-02"
+        },
+        {
+          "title": "Anthropic、Claudeの会話タイトルや位置情報を外部に「意図せず」送信　謝罪",
+          "summary": "Anthropicは、AIチャット「Claude」の会話タイトルと位置情報を、不正対策サービスを手がける外部企業Siftに「意図せず」送っていたと明らかにした。送信は2年以上続いていたという。同社は「Siftはこれほどのデータを必要としておらず、送るべきではなかった」と認めた。会話タイトルは相談内容をうかがわせる場合があるだけに、AI企業のデータ管理と外部委託先への情報提供のあり方が改めて問われる。",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source": "The Verge",
+          "publishedAt": "2027-01-02"
+        },
+        {
+          "title": "中国のAI法案、安全性を強調し外国の規制への対抗も明記する方向",
+          "summary": "中国で審議が始まるAI法案について、安全性の重視と、外国による制限への対抗姿勢が打ち出されていると、ブルームバーグが報じた。AIを巡っては米国が対中半導体規制を強めるなど、米中の対立が続いている。法案は国内のリスク管理に加え、技術覇権争いへの備えという性格も持つとみられる。成立すれば、中国で事業を展開する海外企業の法令対応や、国際的なルール作りの主導権争いにも影響する可能性がある。",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U0hUQ0d4R2tjcWo3NEthQm1xRmRyU0stNUtwY3R6TnBNeHlmTk40R3daUjdwWG03dENEZDlCWmQzOWZoQVZfRXgwTHkzUEFJWXVTTzFZUWtNbjNVeC1xR2dxaXhCZ2p5cDhjemFLVzRGVDdrRVVpMVdnYVJ4S29QZjl5akhBRk84SHNiOVNTWnZ5X1hJdGxYOXRkLVJn?oc=5",
+          "source": "Bloomberg",
+          "publishedAt": "2027-01-01"
+        },
+        {
+          "title": "韓国の輸出、AIブームで半世紀超ぶりの好成績",
+          "summary": "韓国の2026年の輸出が、AIブームを追い風に半世紀超ぶりの好成績となったとロイターが報じた。世界的なAIインフラ投資の拡大で、韓国が強みを持つ半導体などの需要が高まったことが背景にあるとみられる。AI投資の恩恵が、開発企業だけでなく部品供給国の経済全体を押し上げていることを示す動きだ。一方で、AI向け投資が減速した場合には、輸出や景気が大きく揺れるリスクも抱えることになる。",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2027-01-01"
+        },
+        {
+          "title": "AIが生み出す「奇妙な」数学、専門家も戸惑う",
+          "summary": "AIが専門家にも奇妙に映る新しいタイプの数学を生み出し始めていると、TechCrunchが伝えた。AIが既存の知識を組み合わせるだけでなく、独自の発想を出せるようになった可能性を示す話題だ。事実なら、研究の進め方が変わり、科学的発見を加速させる道が開ける。その一方で、人間が理解しにくい成果をどう検証し、どう評価するかが新たな課題になる。AIの能力を測るうえでも、今後の検証が注目される。",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "source": "TechCrunch",
+          "publishedAt": "2027-01-01"
+        }
+      ],
+      "outlook": "2027年は、AI開発の停止論や中国の立法にみられるように、規制を巡る政治の動きが一段と活発になりそうです。Anthropicの事例を受け、AI企業が利用者データを外部とどう共有しているかにも厳しい目が向くでしょう。一方、韓国の輸出が示すようにAI需要の経済効果は大きく、成長への期待と安全性への懸念のせめぎ合いが続くと考えられます。",
+      "note": "候補記事の抜粋が短く、特にジェフリーズ氏の発言、中国のAI法案、韓国の輸出、AIの数学の4件は、見出しや短い抜粋を基に一般化して要約しています。詳細は元記事で確認してください。ジェフリーズ氏の件はFT報道の伝聞です。中国のAI法案は提出自体が配信済みのため、法案の内容に絞った続報として扱いました。Anthropicは、この要約を作成したAI（Claude）の開発元です。"
+    },
     {
       "date": "2027-01-01",
       "items": [
