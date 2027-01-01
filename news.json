@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-31T07:14:44+09:00",
+  "updatedAt": "2027-01-01T09:49:34+09:00",
   "days": [
+    {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "title": "ニューヨーク州のAI安全法が1月1日に施行　違反を重ねれば罰金300万ドル",
+          "summary": "ニューヨーク州のAI安全法「RAISE法」が1月1日に施行される。カリフォルニア州のSB 53と似た内容だが、重大インシデントの報告期限はより短く、罰金の上限も大幅に高い。違反を繰り返した事業者には300万ドルの罰金が科され得るほか、AIの試験を行う拠点の設置も盛り込まれた。有力州が相次いでルールを設けることで、AI開発企業は州ごとの要件への対応を一段と迫られ、連邦レベルの規制論議にも影響しそうだ。",
+          "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+          "source": "ZDNET",
+          "publishedAt": "2027-01-01"
+        },
+        {
+          "title": "米NSA、AIで弱体化した暗号アルゴリズムを名指し　企業は対応急務に",
+          "summary": "米国家安全保障局（NSA）が、AIによって安全性が弱まった暗号アルゴリズムを具体的に示したと、The Registerが報じた。AIが暗号技術を脅かすとの警告を受けて置き換えの動きが広がる中、米政府の情報機関が対象を名指しした点が新たな進展となる。企業や組織のセキュリティ担当者は、自社システムで該当する方式がどこに使われているかを洗い出し、移行を進める必要に迫られそうだ。作業量は大きくなるとみられる。",
+          "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+          "source": "The Register",
+          "publishedAt": "2027-01-01"
+        },
+        {
+          "title": "米Xcel Energy、大手クラウドとAIデータセンター向け電力契約　80億ドル投資へ",
+          "summary": "米電力大手Xcel Energyが、大手クラウド事業者（ハイパースケーラー）とAIデータセンター向けの電力供給契約を結び、80億ドルを投資するとロイターが報じた。生成AIの普及で計算設備の電力需要が急増し、電力会社が巨額の設備投資に踏み切る動きが続いている。AI競争の制約が半導体だけでなく電力の確保にも広がっていることを示す事例だ。一方、データセンターへの反発も強まっており、地域の電力網や料金への影響が注目される。",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2027-01-01"
+        },
+        {
+          "title": "AIが人選を左右したとされるMetaの人員削減、米判事は差し止めず",
+          "summary": "AIツールが対象者の選定を導いたとされるMetaの人員削減について、米国の判事が差し止めを認めない判断を示したとロイターが報じた。企業が採用や評価、解雇といった人事判断にAIを使う例が広がる中、その是非が法廷で問われた事案として注目される。今回の判断は削減を止めないというもので、AI利用の適法性が最終的に確定したとは限らない。今後の審理の行方は、人事でAIを使う企業の説明責任や運用ルールに影響する可能性がある。",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUVBOWENwVnBXRDNrLVNNRlJodVEyd2t2UGQwYm5yRENockhkS0dWWTFoTlhiRzV3bGMzUlVBT2pkUWFPUnN4Qk5nRkMzaWdobDlhN0Fxc1g3QllGVnJzaEwyTmxiTGxmMFNlaDJYcGVDWXlRRVJlLW9RdWRRZEpibzhqWGRKTnViY0JqMmpwYk1tX3R6NEk2WURFNE44MFd2b1ZBWFJDSEtlbzFRMlh5aGF2cEhMblBEX0E?oc=5",
+          "source": "Reuters",
+          "publishedAt": "2026-12-31"
+        },
+        {
+          "title": "2027年のAIは「使うのは安く、作るのは高く」　投資家らが予測",
+          "summary": "AI分野の投資家や起業家は、2027年にAIの利用コストが下がる一方、開発コストは上がると予測している。TechCrunchによると、知能の低価格化に加え、インフラ事業者の再編や、最先端モデルを開発する企業の価格決定力への圧力が見込まれるという。利用企業には導入しやすくなる追い風だが、開発側は重い投資をどう回収するかが問われる。AI企業の競い方や投資マネーの向かう先が変わる可能性があり、業界の勢力図を占う論点となる。",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "source": "TechCrunch",
+          "publishedAt": "2026-12-30"
+        }
+      ],
+      "outlook": "2027年は、州法の施行や訴訟を通じて、AIの安全性と企業の利用責任が具体的に問われる年になりそうです。暗号方式の移行は多くの組織にとって実務上の課題となる可能性があります。電力などへの投資が膨らむ一方で利用価格が下がれば、開発企業の収益性と業界再編が焦点になるでしょう。",
+      "note": "要約は候補記事の見出しと抜粋に基づいており、本文は確認していません。特にNSAの対象アルゴリズム名、Xcel Energyの契約相手や条件、Meta訴訟の判断理由は抜粋に含まれないため、原文で確認してください。"
+    },
     {
       "date": "2026-12-31",
       "items": [
